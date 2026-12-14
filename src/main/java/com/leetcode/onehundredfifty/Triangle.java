@@ -1,7 +1,5 @@
 package com.leetcode.onehundredfifty;
 
-import sun.jvm.hotspot.oops.InstanceKlass;
-
 import java.util.List;
 
 /**
