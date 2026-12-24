@@ -122,5 +122,7 @@ public class DynamicProgramming {
 		for (int j = 0; j < Math.min(numbers[i], m); j++) {
 			ans = Math.max(ans, solve(i + 1, numbers, m, cache));
 		}
+		cache.put(pair, ans);
+		return ans;
 	}
 }
