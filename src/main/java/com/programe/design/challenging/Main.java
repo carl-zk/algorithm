@@ -11,6 +11,9 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.util.StringTokenizer;
 
+/**
+ * poj
+ */
 public class Main {
 
 	static int[] P, d, sz;
